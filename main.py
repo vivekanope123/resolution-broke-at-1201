@@ -2,17 +2,18 @@
 
 The judge weighs the instant laugh first, then punchiness,
 relatability and originality, inside 160 characters. Drafts were
-scored on those; the winner is meta and universal -- the resolution
-dies by researching resolutions, in the exact place it banned, and
-the last two words repeat the crime scene as the punchline.
+scored on those; the winner front-loads the vow, then kills it
+meta-style -- the resolution dies by researching resolutions, in
+the exact place it banned, and the last two words repeat the
+crime scene as the punchline.
 """
 import os
 from pathlib import Path
 
 # (score, draft) -- instant laugh / punch / relatability / originality.
 CANDIDATES = [
-    (9, "I resolved no phone in bed, then broke it at 12:01 a.m. "
-        "googling 'how to keep a New Year's resolution' — in bed."),
+    (9, "No phone in bed, I resolved — then broke it at 12:01 a.m. "
+        "googling 'how to keep a New Year's resolution', in bed."),
     (7, "My resolution was to stop lying to my fitness app; by 12:04 "
         "I'd logged champagne as 'hydration' and dancing as 'leg day'."),
     (6, "I resolved to save money, then bought a $90 planner to track "
